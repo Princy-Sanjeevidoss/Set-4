@@ -1,0 +1,6 @@
+c:\users\acer\documents\visual studio 2012\Projects\set_4\set_4\bin\Debug\set_4.exe.config
+c:\users\acer\documents\visual studio 2012\Projects\set_4\set_4\bin\Debug\set_4.exe
+c:\users\acer\documents\visual studio 2012\Projects\set_4\set_4\bin\Debug\set_4.pdb
+c:\users\acer\documents\visual studio 2012\Projects\set_4\set_4\obj\Debug\set_4.exe
+c:\users\acer\documents\visual studio 2012\Projects\set_4\set_4\obj\Debug\set_4.pdb
+C:\Users\acer\Documents\Visual Studio 2012\Projects\set_4\set_4\obj\Debug\set_4.csprojResolveAssemblyReference.cache
